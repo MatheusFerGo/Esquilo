@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/Esquilo.SharedKernel/Esquilo.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/BuildingBlocks/">
+    <Project Path="tests/BuildingBlocks/Esquilo.SharedKernel.UnitTests/Esquilo.SharedKernel.UnitTests.csproj" />
+  </Folder>
+</Solution>
